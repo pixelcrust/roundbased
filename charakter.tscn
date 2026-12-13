@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d0pynic7ve4ne"]
+
+[ext_resource type="PackedScene" uid="uid://c7yqk57ewbwdn" path="res://assets/Barbarian.glb" id="1_8se0m"]
+[ext_resource type="Script" uid="uid://4mfu6pgutsa6" path="res://charakter.gd" id="1_uciy3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+
+[node name="Charakter" type="CharacterBody3D" unique_id=505872559]
+script = ExtResource("1_uciy3")
+
+[node name="Barbarian" parent="." unique_id=1522440402 instance=ExtResource("1_8se0m")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=55460420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.003745, 0)
+shape = SubResource("CapsuleShape3D_g4v7s")

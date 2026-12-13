@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d2xam1l6ij3ij"]
+
+[ext_resource type="Script" uid="uid://ln04wfs4d334" path="res://camera.gd" id="1_u5kg4"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_g4v7s"]
+
+[node name="Camera" type="CharacterBody3D" unique_id=86396983]
+script = ExtResource("1_u5kg4")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1012994607]
+current = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=5430371]
+shape = SubResource("SphereShape3D_g4v7s")

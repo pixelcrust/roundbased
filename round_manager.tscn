@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b1vh15dsfpmy1"]
+
+[ext_resource type="Script" uid="uid://c0w2q1vft8o0o" path="res://round_manager.gd" id="1_0vfnb"]
+
+[node name="round_manager" type="Node3D" unique_id=1680701250]
+script = ExtResource("1_0vfnb")

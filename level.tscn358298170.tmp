@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d4lfgcin4ny1k"]
+
+[ext_resource type="Texture2D" uid="uid://bnceh6hdy50oj" path="res://assets/texture_01.png" id="1_u52ul"]
+[ext_resource type="PackedScene" uid="uid://d2xam1l6ij3ij" path="res://camera.tscn" id="2_vonw3"]
+[ext_resource type="PackedScene" uid="uid://d0pynic7ve4ne" path="res://charakter.tscn" id="3_oi3di"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g4v7s"]
+albedo_texture = ExtResource("1_u52ul")
+uv1_scale = Vector3(10, 10, 10)
+
+[node name="level" type="Node3D" unique_id=1381607092]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1956876772]
+size = Vector3(20, 0.1, 20)
+material = SubResource("StandardMaterial3D_g4v7s")
+
+[node name="Camera" parent="." unique_id=86396983 instance=ExtResource("2_vonw3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.74117, 0)
+
+[node name="Charakter" parent="." unique_id=505872559 instance=ExtResource("3_oi3di")]
